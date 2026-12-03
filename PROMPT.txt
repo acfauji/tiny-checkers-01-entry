@@ -1,1 +1,0 @@
-Build a checkers engine in main.py for the make.fun tiny-checkers-01 bounty.
