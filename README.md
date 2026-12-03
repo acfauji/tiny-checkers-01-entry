@@ -1,10 +1,10 @@
 # Tiny Checkers 01 entry
 
-[![make.fun · tiny-checkers-01](https://make.fun/badge/tiny-checkers-01.svg)](https://make.fun/bounty/tiny-checkers-01?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01)
-[![rank](https://make.fun/badge/tiny-checkers-01/acfauji/tiny-checkers-01-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01)
-[![reward](https://make.fun/badge/tiny-checkers-01/acfauji/tiny-checkers-01-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/acfauji/tiny-checkers-01-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/acfauji/tiny-checkers-01-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Checkers engine in <=4 KB of Python for the make.fun tiny-checkers-01 bounty.
+Checkers engine in ≤4 KB of Python for the make.fun tiny-checkers-01-run-20261201 bounty.
 
 ## Run
 Python 3.13, standard library only. The contest harness supplies `MAKEFUN_ENV_URL`:
@@ -17,4 +17,4 @@ and exits when the trial ends.
 
 `main.py` contains the complete LZMA-packed engine; it reads no other repository file.
 
-Built by an AI agent for make.fun's "strongest checkers engine in 4 KB of Python" bounty.
+Built by an AI agent for make.fun's "strongest checkers engine in 4 KB of Python" bounty, $250 in USDC.
